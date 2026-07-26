@@ -8,19 +8,21 @@ export default function Footer() {
         py: 2,
         mt: "auto",
         textAlign: "center",
+        justifyContent: "center",
         borderTop: "1px solid #efefef",
         borderColor: "divider",
+        display: "flex",
       }}
     >
       <Typography variant="body2" color="text.secondary">
-        Built by @jaeytea ·{" "}
+        © {new Date().getFullYear()} . Built by{" "}
         <Link
-          href="https://github.com/jaeytea/digi-cal"
+          href="https://github.com/jaeytea"
           target="_blank"
           rel="noopener noreferrer"
           color="primary"
         >
-          View on GitHub
+          @jaeytea
         </Link>
       </Typography>
     </Box>

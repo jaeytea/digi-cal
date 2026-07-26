@@ -15,12 +15,19 @@ export function HomePage() {
 
   return (
     <Container maxWidth="sm" sx={{ py: 6, textAlign: "center" }}>
-      <Typography variant="body1" color="text.secondary" sx={{ mb: 4 }}>
-        Your one-stop tool for digital logic computations.
-      </Typography>
+      <div className="typecontainer">
+        <Typography
+          className="typedtext"
+          variant="body1"
+          color="text.secondary"
+          sx={{ mb: 6, fontSize: "1.2em" }}
+        >
+          Your one-stop tool for digital logic computations.
+        </Typography>
+      </div>
 
-      <Stack direction="row" spacing={3} sx={{ justifyContent: "center" }}>
-        <Card sx={{ width: 220 }}>
+      <Stack direction="row" spacing={8} sx={{ justifyContent: "center" }}>
+        <Card sx={{ width: 220, mt: 6 }}>
           <CardActionArea
             onClick={() => navigate("/gatecal")}
             sx={{
@@ -48,7 +55,6 @@ export function HomePage() {
             </CardContent>
           </CardActionArea>
         </Card>
-
         <Card sx={{ width: 220 }}>
           <CardActionArea
             onClick={() => navigate("/numsystemcal")}
