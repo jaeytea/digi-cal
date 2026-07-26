@@ -9,7 +9,7 @@ import Footer from "./components/Footer";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Box
         sx={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}
       >
