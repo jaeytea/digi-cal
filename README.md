@@ -1,32 +1,42 @@
-# React + TypeScript + Vite
+# Digital Logic Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A small web app for two things every CS geek (me) needs at some point(while solving DSA uhm uhm) : evaluating logic gates and converting between number systems.
 
-Currently, two official plugins are available:
+It's intentionally simple — no backend, no accounts, just a calculator.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Alt Text](public/image.png)
 
-## React Compiler
+## What it does
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Gate Logic Calculator** — pick 2–4 inputs, choose a gate (AND, OR, XOR, NAND, NOR, XNOR, NOT), and see the result computed live using real bitwise operations, with a selectable bit-width (4/8/16-bit) so results wrap around cleanly instead of showing confusing negative numbers.
+- **Number System Conversion** — convert any value between binary, octal, decimal, and hexadecimal.
 
-## Expanding the Oxlint configuration
+## Stack
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+- React + TypeScript (Vite)
+- MUI (Material UI) for components
+- React Router for page navigation
+- Deployed on GitHub Pages
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Running it locally
+
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Building / deploying
+
+```bash
+npm run build
+```
+
+Deployed via GitHub Pages — see `vite.config.ts` for the `base` path if you're forking this and hosting your own.
+
+## Why it's built the way it is
+
+The logic and the UI are kept deliberately separate — `services` dir holds pure, framework-free functions that do the actual math, and the React components just call them, keeping it convenient to test the logic in isolation and reason about bugs without React in the mix.
+
+---
+
+Feel free to poke around, fork it, or tell me what's broken.
