@@ -6,6 +6,7 @@ import { GateCal } from "./pages/GateCal";
 import { NumSystemCal } from "./pages/NumSystemCal";
 import { Box } from "@mui/material";
 import Footer from "./components/Footer";
+import { TruthTable } from "./pages/TruthTable";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/gatecal" element={<GateCal />} />
             <Route path="/numsystemcal" element={<NumSystemCal />} />
+            <Route path="/truthtables" element={<TruthTable />} />
           </Routes>
         </Box>
         <Footer />

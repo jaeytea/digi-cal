@@ -16,6 +16,7 @@ export default function Return() {
         textTransform: "none",
         alignSelf: "flex-start",
         zIndex: 999,
+        position: "relative",
       }}
     >
       <ArrowCircleLeftOutlinedIcon sx={{ fontSize: "3em" }} />

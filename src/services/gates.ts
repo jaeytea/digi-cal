@@ -48,3 +48,5 @@ export const GATE_SYMBOLS: Record<GateType, string> = {
   XNOR: "⊙",
   NOT: "¬",
 };
+
+export const GATES_REQUIRING_SINGLE_INPUT: GateType[] = ["NOT"];
