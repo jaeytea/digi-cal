@@ -1,8 +1,6 @@
-import { Button, Stack, TextField, Typography } from "@mui/material";
+import { Stack, TextField, Typography } from "@mui/material";
 import { GATE_SYMBOLS } from "../services/gates";
 import type { GateType } from "../services/gates";
-import LoopOutlinedIcon from "@mui/icons-material/LoopOutlined";
-import { Tooltip } from "@mui/material";
 import { ResetInputs } from "./ResetInputs";
 
 interface Props {
